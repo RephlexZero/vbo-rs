@@ -8,9 +8,7 @@ all-features = true
 [advisories]
 version = 2
 yanked = "warn"
-# `paste` is an unmaintained macro-only transitive dependency of Parquet. There is no patched
-# release or MSRV-compatible Parquet upgrade that removes it; review this exception on updates.
-ignore = ["RUSTSEC-2024-0436"]
+ignore = []
 
 [licenses]
 version = 2
