@@ -140,7 +140,6 @@ impl Vbo {
         (row < self.rows).then_some(SampleRef { vbo: self, row })
     }
 
-    #[must_use]
     pub fn samples(&self) -> impl ExactSizeIterator<Item = SampleRef<'_>> + '_ {
         (0..self.rows).map(|row| SampleRef { vbo: self, row })
     }

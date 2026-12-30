@@ -104,7 +104,10 @@ fn gate_direction_and_gate_touches_are_deterministic() {
             point: point(0.0, -0.5),
         },
     ];
-    assert!(detect_laps(&reverse_trace, &config).unwrap().is_empty());
+    assert_eq!(
+        detect_laps(&reverse_trace, &config).unwrap(),
+        [] as [racelogic_vbo::Lap; 0]
+    );
 
     let forward_trace = [
         TimedPoint {

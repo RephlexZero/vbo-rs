@@ -27,7 +27,7 @@ fn streaming_visits_rows_without_constructing_a_vbo_table() {
 
     assert_eq!(report.row_count(), 2);
     assert_eq!(report.column_count(), 2);
-    assert!(report.issues.is_empty());
+    assert_eq!(report.issues, [] as [racelogic_vbo::ParseIssue; 0]);
     assert_eq!(
         samples,
         vec![(0, 8, vec![120_000.0, 10.5]), (1, 9, vec![120_001.0, 20.5])]
